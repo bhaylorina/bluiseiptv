@@ -21,16 +21,21 @@ android {
 
     signingConfigs {
         release {
-            storeFile file("my-release-key.jks")
-            storePassword "123456"
-            keyAlias "my-alias"
-            keyPassword "123456"
+            storeFile file("bluise-release-key.jks")
+            storePassword "BluisePass2026!"
+            keyAlias "bluise-alias"
+            keyPassword "BluisePass2026!"
+            
+            v1SigningEnabled true
+            v2SigningEnabled true
+            v3SigningEnabled true
         }
     }
 
     buildTypes {
         release {
             signingConfig signingConfigs.release
+            debuggable false
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile(
@@ -39,6 +44,7 @@ android {
         }
 
         debug {
+            signingConfig signingConfigs.release
             debuggable false
             minifyEnabled true
             shrinkResources true
