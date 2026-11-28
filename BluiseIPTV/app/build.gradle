@@ -26,9 +26,6 @@ android {
             keyAlias "bluise-alias"
             keyPassword "BluisePass2026!"
             
-            v1SigningEnabled true
-            v2SigningEnabled true
-            v3SigningEnabled true
         }
     }
 
